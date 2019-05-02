@@ -1,1 +1,1 @@
-Los Avengers son los heroes de la civilización.
+Los Avengers son los héroes de la civilización.
