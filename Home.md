@@ -4,4 +4,4 @@ Bienvenidos al Wiki de los Avenger
 
 ### Instalación
 
-Pasos para la [instalación](Instalación)
+Hacer click [aquí](Instalación) para la instalación
