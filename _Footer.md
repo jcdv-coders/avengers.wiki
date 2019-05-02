@@ -1,1 +1,1 @@
-Información confidencial - no leer
+Información confidencial - no distribuir sin autorización
